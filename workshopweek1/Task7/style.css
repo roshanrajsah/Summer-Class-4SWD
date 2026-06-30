@@ -1,0 +1,141 @@
+/* Reset and Base Layout */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9ecef;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* Navbar Layout */
+.navbar {
+    background-color: #1a252f;
+    padding: 12px 20px;
+    width: 100%;
+}
+
+.nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    gap: 10px;
+}
+
+.nav-btn {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    padding: 8px 16px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.nav-btn:hover {
+    background-color: #2c3e50;
+}
+
+/* Active Highlight Button style */
+.active-btn {
+    background-color: #007bff;
+}
+
+.active-btn:hover {
+    background-color: #0056b3;
+}
+
+/* Centered Document Card Container */
+.page-card {
+    background-color: #ffffff;
+    width: 92%;
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 40px 50px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* Typography elements */
+h1 {
+    font-size: 34px;
+    color: #212529;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #212529;
+    font-weight: 600;
+    margin-top: 35px;
+    margin-bottom: 15px;
+}
+
+/* Colored Alert/Info Box Callouts */
+.alert-box {
+    padding: 18px 24px;
+    margin-bottom: 20px;
+    font-size: 15.5px;
+    border-radius: 2px;
+}
+
+/* Pink Info Component */
+.alert-pink {
+    background-color: #fde8e8;
+    border-left: 4px solid #c81e1e;
+    color: #9b1c1c;
+}
+
+.highlight-pink {
+    color: #c81e1e;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Darker Blue Info Component */
+.alert-blue {
+    background-color: #f0f4f8;
+    border-left: 4px solid #0066cc;
+    color: #244260;
+}
+
+/* Light Grey/Blue Content block */
+.alert-light-blue {
+    background-color: #f8f9fa;
+    border-left: 4px solid #0066cc;
+    color: #333333;
+}
+
+/* Yellow Info Component */
+.alert-yellow {
+    background-color: #fef6e0;
+    border-left: 4px solid #d59b00;
+    color: #705100;
+}
+
+/* List Formatting links */
+.alert-light-blue a, .examples-list a {
+    color: #0000ff;
+    text-decoration: underline;
+}
+
+.examples-heading {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 25px;
+    margin-bottom: 10px;
+    color: #212529;
+}
+
+.examples-list {
+    padding-left: 25px;
+}
+
+.examples-list li {
+    font-size: 15.5px;
+    margin-bottom: 8px;
+}

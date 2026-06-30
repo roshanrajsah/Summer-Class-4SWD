@@ -1,0 +1,61 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --background: white;
+    --primary-color: rgb(202, 202, 217);
+    --font-color: rgb(173, 51, 51);
+}
+
+body{
+    width: 100vw;
+    background-color: var(--primary-color);
+}
+
+html{
+    
+    font-size: 5px; 
+}
+
+h1{
+    font-size: 5rem; 
+    display: inline;
+}
+
+.parent{
+    font-size: 5px;
+}
+
+.child{
+    width: 20vw;
+    height: 20vh;
+    background-color: var(--background);
+    font-size: 2em; 
+    color: var(--font-color);
+    margin-bottom: 12px;
+}
+
+span{
+    font-size: 2em; 
+    background-color: antiquewhite;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+}
+
+.unique{
+    float: left;
+}
+
+p{
+    background-color: var(--background);
+    color: var(--font-color);
+}
+
+img{
+    width: 100px;
+    height: auto;
+}

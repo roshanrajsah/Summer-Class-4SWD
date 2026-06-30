@@ -1,0 +1,101 @@
+/* Reset basic styles */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Times, serif;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.5;
+    display: flex;
+    justify-content: center;
+    padding: 30px 20px;
+}
+
+.page-container {
+    width: 100%;
+    max-width: 1100px;
+}
+
+/* Navigation Links */
+.top-nav {
+    font-size: 16px;
+    margin-bottom: 25px;
+}
+
+.top-nav a, .examples-list a, .alert-light-blue a {
+    color: #0000ee;
+    text-decoration: underline;
+}
+
+/* Headings */
+h1 {
+    font-size: 36px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 30px;
+    margin-bottom: 15px;
+}
+
+/* Alert Boxes Styling */
+.alert-box {
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+/* Pink Info Box */
+.alert-pink {
+    background-color: #ffe6e6;
+    border-left: 5px solid #ff4d4d;
+}
+
+.highlight-pink {
+    color: #cc0000;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Blue Info Box */
+.alert-blue {
+    background-color: #f2f7fa;
+    border-left: 5px solid #0066cc;
+    color: #333333;
+}
+
+/* Light Blue/Grey Example Box */
+.alert-light-blue {
+    background-color: #f9fbfd;
+    border-left: 5px solid #7094b8;
+}
+
+/* Yellow Info Box */
+.alert-yellow {
+    background-color: #fff9e6;
+    border-left: 5px solid #ffcc00;
+    color: #5c4300;
+}
+
+/* Lists and Examples text */
+.examples-heading {
+    font-size: 16px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+.examples-list {
+    padding-left: 30px;
+}
+
+.examples-list li {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
